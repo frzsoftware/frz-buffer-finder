@@ -11,7 +11,7 @@
 #property copyright   "FRZ Software Official"
 #property link        "https://www.frzsoftware.com"
 #property version     "1.10"
-#property description "All Rights Reserved @ FRZ Software\n\nDisclaimer: This software is provided as is without any warranties. We are not responsible for any losses you may incur. Use it at your own risk.\n\n# User Manuals: frzsoftware.com/kb\n# Discord Forum: frzsoftware.com/discord\n# Technical Support Bot: frzsoftware.com/tech"
+#property description "Copyright (c) 2026 FRZ Software. Licensed under the MIT License (see LICENSE).\n\nDisclaimer: This software is provided as is without any warranties. We are not responsible for any losses you may incur. Use it at your own risk.\n\n# User Manuals: frzsoftware.com/kb\n# Discord Forum: frzsoftware.com/discord\n# Technical Support Bot: frzsoftware.com/tech"
 #ifndef __MQL5__
 #property strict
 #endif
